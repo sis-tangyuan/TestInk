@@ -46,6 +46,15 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+    // androidx.ink
+    implementation(libs.ink.nativeloader)
+    implementation(libs.ink.strokes)
+    implementation(libs.ink.rendering)
+    implementation(libs.ink.storage)
+    implementation(libs.ink.authoring.compose)
+    implementation(libs.ink.brush.compose)
+    implementation(libs.ink.geometry.compose)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
